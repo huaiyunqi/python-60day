@@ -1,0 +1,11 @@
+# Git 不用管的文件（自动忽略）
+
+# PyCharm 的配置，属于你电脑自己的事
+.idea/
+# Python 运行时生成的缓存
+__pycache__/
+*.pyc
+# 桌面快捷方式
+*.lnk
+# 待办清单的数据（你自己跑出来的）
+todos.json

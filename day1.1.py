@@ -1,0 +1,8 @@
+name = input("你叫什么？")
+age = input("你几岁？")
+city = input("你来自哪？")
+hobby = input("你喜欢什么？")
+print("大家好，我叫", name)
+print("我今年", age, "岁")
+print("我来自", city)
+print("我喜欢", hobby)
