@@ -9,3 +9,5 @@ __pycache__/
 *.lnk
 # 待办清单的数据（你自己跑出来的）
 todos.json
+# 密钥文件，绝对不能上传到 GitHub
+.env
